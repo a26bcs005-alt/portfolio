@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gayathri | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Gayathri<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">☀️</button>
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Gayathri</span></h1>
+            <h2>I'm a <span id="typing"></span></h2>
+            <p>
+                I am a college student passionate about technology,
+                programming and creative web development.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Gayathri profile photo">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <div>
+                <h3>Who Am I?</h3>
+                <p>
+                    Hello! I'm Gayathri, a college student interested in
+                    computer science and technology. I enjoy learning
+                    new skills, solving problems and creating websites.
+                    My goal is to become a successful professional in
+                    the IT field.
+                </p>
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <div class="skill-info">
+                    <span>HTML</span><span>90%</span>
+                </div>
+                <div class="progress"><div style="--level:90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>CSS</span><span>80%</span>
+                </div>
+                <div class="progress"><div style="--level:80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>JavaScript</span><span>70%</span>
+                </div>
+                <div class="progress"><div style="--level:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>Python</span><span>75%</span>
+                </div>
+                <div class="progress"><div style="--level:75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>College Education</h3>
+                <p>2025 - Present</p>
+                <p>Your College Name</p>
+                <p>Computer Science Student</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Higher Secondary Education</h3>
+                <p>2023 - 2025</p>
+                <p>Your School Name</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-container">
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Personal Portfolio</h3>
+                <p>A responsive website to showcase my skills and achievements.</p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+                <h3>AI Prompt Generator</h3>
+                <p>A simple application that helps students create effective AI prompts.</p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📚</div>
+                <h3>Student Quiz App</h3>
+                <p>An interactive quiz application for student learning.</p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+        <h2 class="section-title">My <span>Certifications</span></h2>
+
+        <div class="certificate-card">
+            <h3>Web Development Certificate</h3>
+            <p>Add your certificate name and issuing organization here.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Talk!</h3>
+                <p>📧 Email: gayathri@example.com</p>
+                <p>📱 Phone: +91 98765 43210</p>
+                <p>📍 Location: Tamil Nadu, India</p>
+            </div>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="formMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Gayathri. All Rights Reserved.</p>
+        <a href="#home">⬆ Back to Top</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
